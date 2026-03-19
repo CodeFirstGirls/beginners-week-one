@@ -18,3 +18,5 @@ Open the file `index.html` in your text editor and in Chrome, change it into val
 
 ## Extension task
 Create a new file called `html-cheatsheet.html`. In here write down all you can know about HTML and the different tags from the lesson and from the example page. Make sure to mark it all up with valid HTML, and make sure that it is properly indented!
+
+# Changes made on feature branch
